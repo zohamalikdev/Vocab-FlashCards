@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aesthetic Flashcards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="deck-container">
+        <div class="progress-bar-container">
+            <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        
+        <div class="flashcard" id="flashcard">
+            <div class="card-inner">
+                <div class="card-front">
+                    <p class="card-label">Vocabulary</p>
+                    <h1 id="vocab-word">Loading...</h1>
+                    <span class="hint-text">Tap to flip ✦</span>
+                </div>
+                <div class="card-back">
+                    <p class="card-label">Meaning</p>
+                    <p id="vocab-meaning">Loading...</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-row">
+            <button id="prev-btn" class="circle-btn">←</button>
+            <div id="card-counter" class="counter-tag">1 / 1</div>
+            <button id="next-btn" class="circle-btn">→</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
